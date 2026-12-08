@@ -1,0 +1,33 @@
+image,id,name,expected,predicted,answer,shape,result,note
+BG_00.png,1,Side cover 2,,NOT JUDGED,NOT JUDGED,,,not visible in mask
+BG_00.png,2,Side cover-1,,NOT JUDGED,NOT JUDGED,,,too large (body)
+BG_00.png,3,Large_washer-2,,NOT JUDGED,NOT JUDGED,,,not visible in mask
+BG_00.png,4,Large_washer-3,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,5,Large_washer-4,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,6,Large_washer-5,,NOT JUDGED,NOT JUDGED,,,not visible in mask
+BG_00.png,7,Large_washer-1,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,8,Small_Washer_2,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,9,Small_Washer_1,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,10,Nuts_M10_5,,NOT JUDGED,NOT JUDGED,,,not visible in mask
+BG_00.png,11,Nuts_M10_4,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,12,Nuts_M10_3,,NOT JUDGED,NOT JUDGED,,,not visible in mask
+BG_00.png,13,Nuts_M10_2,,NOT JUDGED,NOT JUDGED,,,not visible in mask
+BG_00.png,14,Nuts_M10_1,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,15,Bolts_M10_5,PRESENT,PRESENT,PRESENT,0.42,OK,
+BG_00.png,16,Bolts_M10_4,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,17,Bolts_M10_3,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,18,Bolts_M10_2,,NOT JUDGED,NOT JUDGED,,,not visible in mask
+BG_00.png,19,Bolts_M10_1,PRESENT,PRESENT,PRESENT,0.49,OK,
+BG_00.png,20,Nuts_M8_6,,NOT JUDGED,NOT JUDGED,,,not visible in mask
+BG_00.png,21,Nuts_M8_5,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,22,Nuts_M8_4,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,23,Nuts_M8_3,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,24,Nuts_M8_2,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,25,Nuts_M8_1,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,26,Bolts_M8_6,,NOT JUDGED,NOT JUDGED,,,not visible in mask
+BG_00.png,27,Bolts_M8_5,,NOT JUDGED,NOT JUDGED,,,not visible in mask
+BG_00.png,28,Bolts_M8_4,PRESENT,PRESENT,PRESENT,0.58,OK,
+BG_00.png,29,Bolts_M8_3,PRESENT,PRESENT,PRESENT,0.56,OK,
+BG_00.png,30,Bolts_M8_2,ABSENT,ABSENT,ABSENT,0.57,OK,
+BG_00.png,31,Bolts_M8_1,ABSENT,ABSENT,ABSENT,0.44,OK,
+BG_00.png,32,Box,,NOT JUDGED,NOT JUDGED,,,too large (body)

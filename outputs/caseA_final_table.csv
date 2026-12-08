@@ -1,0 +1,129 @@
+image,id,name,expected,predicted,answer,shape,result,note
+BG_00.png,1,side_cover,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,2,box,,NOT JUDGED,NOT JUDGED,,,too large (body)
+BG_00.png,3,slanted_plate,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,4,small_washer_2,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,5,small_washer_1,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,6,large_washer_5,PRESENT,PRESENT,PRESENT,0.73,OK,
+BG_00.png,7,large_washer_4,PRESENT,PRESENT,PRESENT,0.77,OK,
+BG_00.png,8,large_washer_3,PRESENT,PRESENT,PRESENT,0.74,OK,
+BG_00.png,9,large_washer_2,PRESENT,PRESENT,PRESENT,0.77,OK,
+BG_00.png,10,large_washer_1,PRESENT,PRESENT,PRESENT,0.77,OK,
+BG_00.png,11,M10_nuts_5,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,12,M10_nuts_4,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,13,M10_nuts_3,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,14,M10_nuts_2,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,15,M10_nuts_1,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,16,M8_nuts_3,PRESENT,PRESENT,PRESENT,0.59,OK,
+BG_00.png,17,M8_nuts_6,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,18,M8_nuts_5,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,19,M8_nuts_4,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,20,M8_nuts_1,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,21,M8_nuts_2,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,PRESENT,0.71,OK,
+BG_00.png,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,PRESENT,0.7,OK,
+BG_00.png,24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,PRESENT,0.7,OK,
+BG_00.png,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,PRESENT,0.63,OK,
+BG_00.png,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,PRESENT,0.66,OK,
+BG_00.png,27,hex nut style 1 gradeab_iso-7_BRep_1.003,AMBIGUOUS,PRESENT,PRESENT,0.42,not scored,
+BG_00.png,28,hex nut style 1 gradeab_iso-7_BRep_1.004,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00.png,29,hex nut style 1 gradeab_iso-7_BRep_1.001,,NOT JUDGED,NOT JUDGED,,,not visible in mask
+BG_00.png,30,hex nut style 1 gradeab_iso-7_BRep_1.002,,NOT JUDGED,NOT JUDGED,,,not visible in mask
+BG_00.png,31,hex nut style 1 gradeab_iso-7_BRep_1.027,,NOT JUDGED,NOT JUDGED,,,not visible in mask
+BG_00.png,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,PRESENT,0.54,OK,
+BG_00_TestImage.png,1,side_cover,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage.png,2,box,,NOT JUDGED,NOT JUDGED,,,too large (body)
+BG_00_TestImage.png,3,slanted_plate,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage.png,4,small_washer_2,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage.png,5,small_washer_1,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage.png,6,large_washer_5,PRESENT,PRESENT,PRESENT,0.73,OK,
+BG_00_TestImage.png,7,large_washer_4,PRESENT,PRESENT,PRESENT,0.77,OK,
+BG_00_TestImage.png,8,large_washer_3,PRESENT,PRESENT,PRESENT,0.74,OK,
+BG_00_TestImage.png,9,large_washer_2,PRESENT,PRESENT,PRESENT,0.77,OK,
+BG_00_TestImage.png,10,large_washer_1,ABSENT,ABSENT,ABSENT,0.3,OK,
+BG_00_TestImage.png,11,M10_nuts_5,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage.png,12,M10_nuts_4,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage.png,13,M10_nuts_3,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage.png,14,M10_nuts_2,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage.png,15,M10_nuts_1,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage.png,16,M8_nuts_3,PRESENT,PRESENT,PRESENT,0.59,OK,
+BG_00_TestImage.png,17,M8_nuts_6,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage.png,18,M8_nuts_5,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage.png,19,M8_nuts_4,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage.png,20,M8_nuts_1,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage.png,21,M8_nuts_2,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage.png,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,PRESENT,0.71,OK,
+BG_00_TestImage.png,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,PRESENT,0.7,OK,
+BG_00_TestImage.png,24,hex nut style 1 gradeab_iso-7_BRep_1.021,ABSENT,ABSENT,ABSENT,0.21,OK,
+BG_00_TestImage.png,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,PRESENT,0.63,OK,
+BG_00_TestImage.png,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,PRESENT,0.66,OK,
+BG_00_TestImage.png,27,hex nut style 1 gradeab_iso-7_BRep_1.003,AMBIGUOUS,PRESENT,PRESENT,0.42,not scored,
+BG_00_TestImage.png,28,hex nut style 1 gradeab_iso-7_BRep_1.004,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage.png,29,hex nut style 1 gradeab_iso-7_BRep_1.001,,NOT JUDGED,NOT JUDGED,,,not visible in mask
+BG_00_TestImage.png,30,hex nut style 1 gradeab_iso-7_BRep_1.002,,NOT JUDGED,NOT JUDGED,,,not visible in mask
+BG_00_TestImage.png,31,hex nut style 1 gradeab_iso-7_BRep_1.027,,NOT JUDGED,NOT JUDGED,,,not visible in mask
+BG_00_TestImage.png,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,PRESENT,0.54,OK,
+BG_00_TestImage2.png,1,side_cover,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage2.png,2,box,,NOT JUDGED,NOT JUDGED,,,too large (body)
+BG_00_TestImage2.png,3,slanted_plate,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage2.png,4,small_washer_2,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage2.png,5,small_washer_1,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage2.png,6,large_washer_5,PRESENT,PRESENT,PRESENT,0.73,OK,
+BG_00_TestImage2.png,7,large_washer_4,PRESENT,PRESENT,PRESENT,0.77,OK,
+BG_00_TestImage2.png,8,large_washer_3,PRESENT,PRESENT,PRESENT,0.74,OK,
+BG_00_TestImage2.png,9,large_washer_2,PRESENT,PRESENT,PRESENT,0.77,OK,
+BG_00_TestImage2.png,10,large_washer_1,ALTERED,ALTERED,PRESENT,0.69,OK,
+BG_00_TestImage2.png,11,M10_nuts_5,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage2.png,12,M10_nuts_4,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage2.png,13,M10_nuts_3,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage2.png,14,M10_nuts_2,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage2.png,15,M10_nuts_1,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage2.png,16,M8_nuts_3,PRESENT,PRESENT,PRESENT,0.59,OK,
+BG_00_TestImage2.png,17,M8_nuts_6,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage2.png,18,M8_nuts_5,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage2.png,19,M8_nuts_4,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage2.png,20,M8_nuts_1,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage2.png,21,M8_nuts_2,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage2.png,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,PRESENT,0.71,OK,
+BG_00_TestImage2.png,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,PRESENT,0.7,OK,
+BG_00_TestImage2.png,24,hex nut style 1 gradeab_iso-7_BRep_1.021,ALTERED,ALTERED,PRESENT,0.67,OK,
+BG_00_TestImage2.png,25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,PRESENT,PRESENT,0.63,OK,
+BG_00_TestImage2.png,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,PRESENT,0.66,OK,
+BG_00_TestImage2.png,27,hex nut style 1 gradeab_iso-7_BRep_1.003,AMBIGUOUS,PRESENT,PRESENT,0.42,not scored,
+BG_00_TestImage2.png,28,hex nut style 1 gradeab_iso-7_BRep_1.004,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage2.png,29,hex nut style 1 gradeab_iso-7_BRep_1.001,,NOT JUDGED,NOT JUDGED,,,not visible in mask
+BG_00_TestImage2.png,30,hex nut style 1 gradeab_iso-7_BRep_1.002,,NOT JUDGED,NOT JUDGED,,,not visible in mask
+BG_00_TestImage2.png,31,hex nut style 1 gradeab_iso-7_BRep_1.027,,NOT JUDGED,NOT JUDGED,,,not visible in mask
+BG_00_TestImage2.png,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,PRESENT,0.54,OK,
+BG_00_TestImage3.png,1,side_cover,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage3.png,2,box,,NOT JUDGED,NOT JUDGED,,,too large (body)
+BG_00_TestImage3.png,3,slanted_plate,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage3.png,4,small_washer_2,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage3.png,5,small_washer_1,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage3.png,6,large_washer_5,PRESENT,PRESENT,PRESENT,0.73,OK,
+BG_00_TestImage3.png,7,large_washer_4,PRESENT,PRESENT,PRESENT,0.74,OK,
+BG_00_TestImage3.png,8,large_washer_3,PRESENT,PRESENT,PRESENT,0.74,OK,
+BG_00_TestImage3.png,9,large_washer_2,PRESENT,PRESENT,PRESENT,0.77,OK,
+BG_00_TestImage3.png,10,large_washer_1,PRESENT,PRESENT,PRESENT,0.77,OK,
+BG_00_TestImage3.png,11,M10_nuts_5,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage3.png,12,M10_nuts_4,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage3.png,13,M10_nuts_3,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage3.png,14,M10_nuts_2,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage3.png,15,M10_nuts_1,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage3.png,16,M8_nuts_3,PRESENT,PRESENT,PRESENT,0.59,OK,
+BG_00_TestImage3.png,17,M8_nuts_6,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage3.png,18,M8_nuts_5,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage3.png,19,M8_nuts_4,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage3.png,20,M8_nuts_1,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage3.png,21,M8_nuts_2,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage3.png,22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,PRESENT,PRESENT,0.71,OK,
+BG_00_TestImage3.png,23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,PRESENT,PRESENT,0.7,OK,
+BG_00_TestImage3.png,24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,PRESENT,PRESENT,0.7,OK,
+BG_00_TestImage3.png,25,hex nut style 1 gradeab_iso-7_BRep_1.017,ALTERED,ALTERED,PRESENT,0.58,OK,
+BG_00_TestImage3.png,26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,PRESENT,PRESENT,0.66,OK,
+BG_00_TestImage3.png,27,hex nut style 1 gradeab_iso-7_BRep_1.003,AMBIGUOUS,PRESENT,PRESENT,0.42,not scored,
+BG_00_TestImage3.png,28,hex nut style 1 gradeab_iso-7_BRep_1.004,,NOT JUDGED,NOT JUDGED,,,too small to judge
+BG_00_TestImage3.png,29,hex nut style 1 gradeab_iso-7_BRep_1.001,,NOT JUDGED,NOT JUDGED,,,not visible in mask
+BG_00_TestImage3.png,30,hex nut style 1 gradeab_iso-7_BRep_1.002,,NOT JUDGED,NOT JUDGED,,,not visible in mask
+BG_00_TestImage3.png,31,hex nut style 1 gradeab_iso-7_BRep_1.027,,NOT JUDGED,NOT JUDGED,,,not visible in mask
+BG_00_TestImage3.png,32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,PRESENT,PRESENT,0.54,OK,

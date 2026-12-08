@@ -1,0 +1,7 @@
+image,id,name,mean_edge_dist,diff_vs_ref,status
+BG_00.png,15,Bolts_M10_5,3.0,,PRESENT
+BG_00.png,19,Bolts_M10_1,4.3,,PRESENT
+BG_00.png,28,Bolts_M8_4,4.0,,PRESENT
+BG_00.png,29,Bolts_M8_3,3.4,,PRESENT
+BG_00.png,30,Bolts_M8_2,12.8,,ABSENT
+BG_00.png,31,Bolts_M8_1,9.1,,ABSENT
